@@ -1,0 +1,10 @@
+{
+  "id": "table-tidy",
+  "title": "Table Tidy",
+  "description": "Keeps a long-running world fast during play: the chat is pruned to the latest messages as you go, the chat sidebar only draws the newest cards, and orphaned combats are cleared.",
+  "version": "0.1.0",
+  "authors": [{ "name": "Ryan Parker" }],
+  "compatibility": { "minimum": "14", "verified": "14" },
+  "esmodules": ["scripts/main.mjs"],
+  "flags": {}
+}
